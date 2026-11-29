@@ -19,4 +19,5 @@ class Calendar:
 
     def has_conflict(self, startTime: datetime, endTime: datetime) -> bool:
         return any(m.overlaps(startTime, endTime) for m in self.viewScheduledMeetings())
+        
     

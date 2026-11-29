@@ -54,3 +54,4 @@ class User:
         # Stub for unbuilt feature
         raise NotImplementedError("cancelMeeting is a stub in this prototype.")
     
+    

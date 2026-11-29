@@ -13,3 +13,4 @@ class NotificationService:
             f"'{meeting.title}' ({meeting.startTime} - {meeting.endTime}) to: {recipients_display}"
         )
         return "notificationsSent"
+        
