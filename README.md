@@ -8,5 +8,3 @@
    $env:PYTHONPATH = "."
    python -m main
    ```
-   *(On macOS/Linux: `PYTHONPATH=. python3 -m main`)*
-````[cite: 1, 6]
